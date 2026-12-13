@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output & TypeScript incremental cache
+dist/
+*.tsbuildinfo
+
+# Raw brand & menu assets (do not commit)
+assets-raw/
+
+# Environment & Cloudflare Wrangler local state
+.dev.vars
+.wrangler/
+.env
+.env.*
+*.local
